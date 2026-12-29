@@ -35,15 +35,6 @@ Proyek ini membangun dan membandingkan tiga algoritma *clustering* (*unsupervise
 2. Hierarchical Clustering (`n_clusters=4`, `linkage='ward'`)
 3. DBSCAN (`eps=1.20`, `min_samples=7`)
 
-## Struktur Repository
-```
-.
-├── dataset/
-│   └── maternal_health_risk.csv
-├── README.md
-└── negoro_angin.ipynb
-```
-
 ## Hasil Evaluasi
 
 | Model | Parameter | Jumlah Cluster | Noise | Silhouette Score | Davies-Bouldin Index |
@@ -54,12 +45,3 @@ Proyek ini membangun dan membandingkan tiga algoritma *clustering* (*unsupervise
 
 **Model terbaik:** K-Means ($K = 4$), karena memperoleh *Silhouette Score* tertinggi di antara ketiga model ($0{,}3044$), memetakan seluruh 452 data unik tanpa membuang data sebagai *noise*, serta menghasilkan empat segmen klinis yang jelas.
 
-## Cara Menjalankan
-
-1. Klik tombol **Open In Colab** di bagian atas README ini.
-2. Dataset dibaca otomatis dari repository ini (`dataset/maternal_health_risk.csv`), dengan UCI Repository sebagai cadangan, jadi tidak perlu mengunggah file manual.
-3. Jalankan seluruh sel dari atas ke bawah (**Runtime > Run all**).
-
-## Teknologi
-
-Python, Google Colab, pandas, NumPy, matplotlib, seaborn, scikit-learn, SciPy.
