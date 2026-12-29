@@ -10,10 +10,10 @@
 
 | No | Nama | NIM | Model | Tanggung Jawab |
 |----|------|-----|-------|----------------|
-| 1 | Assyifa Nur Fauziyah Jaelani (**Ketua**) | 25523200 |  |  |
-| 2 | Ahmad Azzuri Pakalessy | 25523120 |  |  |
-| 3 | Aufaa Luthfia Surya | 25523197 |  |  |
-| 4 | Umami Rosana Mukhson | 25523199 |  |  |
+| 1 | Assyifa Nur Fauziyah Jaelani (**Ketua**) | 25523200 | K-means | Koordinasi kelompok, penyusunan identitas kelompok dan rumusan masalah, penulisan `README.md`, serta pengelolaan repository GitHub |
+| 2 | Ahmad Azzuri Pakalessy | 25523120 | Hierarchical Clustering | Pemilihan dan deskripsi dataset, *data understanding*, *preprocessing* (*missing value*, penghapusan data duplikat, seleksi fitur, dan *standard scaling*) |
+| 3 | Aufaa Luthfia Surya | 25523197 | DBSCAN | Evaluasi seluruh model (*Silhouette Score* dan *Davies-Bouldin Index*), penyusunan tabel perbandingan, penentuan model terbaik, serta analisis dan kesimpulan |
+| 4 | Umami Rosana Mukhson | 25523199 | - | *Exploratory Data Analysis* (EDA) beserta visualisasi dan temuannya, serta pembuatan profil dan visualisasi *cluster* dari model terbaik |
 
 ## Deskripsi Proyek
 
